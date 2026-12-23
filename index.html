@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#005B96">
+  <meta name="description" content="Dynamed Equipments product brochure library. Browse partner companies and find product brochures.">
+  <title>Product Resource Centre | Dynamed Equipments</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+    <a class="brand" href="#" aria-label="Dynamed Equipments home">
+    <img src="./assets/dynamed-logo.png"
+         alt="Dynamed Equipments"
+         class="company-logo">
+</a>      <a class="home-link" href="#">Product library</a>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">DYNAMED EQUIPMENTS</p>
+        <h1>Product Resource Centre</h1>
+        <p>Find, view and download product brochures from our partner companies.</p>
+      </div>
+      <div class="search-wrap">
+        <label for="search" class="visually-hidden">Search product or partner</label>
+        <div class="search-field"><span id="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search product or partner..." autocomplete="off"><button id="clear" type="button" hidden aria-label="Clear search">×</button></div>
+      </div>
+    </section>
+    <section class="content" aria-labelledby="section-title">
+      <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb" hidden></nav>
+      <div class="section-head">
+        <div><h2 id="section-title" tabindex="-1">Our partners</h2><p id="summary" role="status" aria-live="polite">Loading catalogue…</p></div>
+        <div id="sort-wrap" hidden><label for="sort" class="visually-hidden">Sort brochures</label><select id="sort"><option value="default">Default order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></div>
+      </div>
+      <div id="catalogue"></div>
+      <noscript><p>Enable JavaScript to browse the product catalogue.</p></noscript>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><strong>Dynamed Equipments</strong><span>Product Resource Centre</span></div></footer>
+</body>
+</html>

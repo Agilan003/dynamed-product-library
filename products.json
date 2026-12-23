@@ -1,0 +1,136 @@
+{
+  "partners": [
+    {
+      "id": "inomed",
+      "name": "Inomed",
+      "category": "Neurosurgical technologies",
+      "folder": "Inomed brochures",
+      "products": [
+        {
+          "name": "Fire & Ice – C3 Cryosystem",
+          "file": "Brochure_Fire_Ice_C3cryosystem.pdf"
+        },
+        {
+          "name": "Fire & Ice – RF",
+          "file": "Brochure_Fire_Ice_RF.pdf"
+        },
+        {
+          "name": "C2 Xplore",
+          "file": "C2Xplore.pdf"
+        },
+        {
+          "name": "C3 Cryosystem",
+          "file": "C3Cryosystem.pdf"
+        },
+        {
+          "name": "ISIS MER System",
+          "file": "ISIS MER System.pdf"
+        },
+        {
+          "name": "ISIS Xpert",
+          "file": "ISIS Xpert.pdf"
+        },
+        {
+          "name": "LG 2 s EEG Flyer",
+          "file": "LG 2 s EEG_Flyer.pdf"
+        },
+        {
+          "name": "RF LG 4",
+          "file": "RF LG 4.pdf"
+        },
+        {
+          "name": "RF LG1 and LG2 Flyer",
+          "file": "RF LG1 and LG2 flyer.pdf"
+        },
+        {
+          "name": "RF LG2",
+          "file": "RF LG2.pdf"
+        },
+        {
+          "name": "Spine – Overall Brochure",
+          "file": "Spine_brochure_overall.pdf"
+        },
+        {
+          "name": "Stereotactic Frame – ZD Frame",
+          "file": "Stereotactic frame - ZD frame.pdf"
+        },
+        {
+          "name": "SUSy Frame",
+          "file": "SUSy Frame.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mitaka",
+      "name": "Mitaka",
+      "category": "Surgical microscopes",
+      "folder": "Mitaka brochures",
+      "products": [
+        {
+          "name": "HawkSight",
+          "file": "Hawk Sight Catalogue.pdf"
+        },
+        {
+          "name": "MM80 YOH",
+          "file": "Mitaka MM80_YOH Broucher.pdf"
+        },
+        {
+          "name": "MM51 SOH",
+          "file": "MM51SOH.pdf"
+        },
+        {
+          "name": "MM80 SOH",
+          "file": "MM80 SOH.pdf"
+        },
+        {
+          "name": "MM80 SS1",
+          "file": "MM80SS1 catalogue.pdf"
+        },
+        {
+          "name": "MM90 SOH",
+          "file": "MM90SOH catalogue.pdf"
+        },
+        {
+          "name": "MM90 YOH",
+          "file": "MM90YOH.pdf"
+        }
+      ]
+    },
+    {
+      "id": "claronav",
+      "name": "ClaroNav",
+      "category": "Surgical navigation",
+      "folder": "Claronav brochure",
+      "products": [
+        {
+          "name": "Navient",
+          "file": "Navient.pdf"
+        }
+      ]
+    },
+    {
+      "id": "medex",
+      "name": "Medex",
+      "category": "Surgical lasers",
+      "folder": "Medex brochure",
+      "products": [
+        {
+          "name": "Laserpro 980",
+          "file": "Laserpro 980.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sonicmed",
+      "name": "Sonicmed",
+      "category": "Surgical equipment",
+      "folder": "Sonicmed brochure",
+      "products": [
+        {
+          "name": "CUSA",
+          "file": "CUSA.pdf"
+        }
+      ]
+    }
+  ]
+}
